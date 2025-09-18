@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Teaching Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2D3748', // Dark gray
+                        secondary: '#4A5568', // Medium gray
+                        accent: '#3182CE', // Blue accent
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .btn-gradient-1 {
+                background-image: radial-gradient(circle, #4299e1, #3182ce);
+            }
+            .btn-gradient-2 {
+                background-image: radial-gradient(circle, #63b3ed, #4299e1);
+            }
+            .btn-gradient-3 {
+                background-image: radial-gradient(circle, #90cdf4, #63b3ed);
+            }
+            .text-gradient {
+                background-clip: text;
+                -webkit-background-clip: text;
+                color: transparent;
+                background-image: linear-gradient(to right, #3182ce, #4299e1);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen font-sans text-gray-800">
+    <!-- Header -->
+    <header class="bg-white py-6 border-b border-gray-100">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 mr-3 flex items-center justify-center rounded-full bg-gradient-to-br from-accent to-blue-400 text-white">
+                        <i class="fa fa-basketball-ball"></i>
+                    </div>
+                    <h1 class="text-xl font-semibold text-primary">Basketball Teaching Platform</h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-accent font-medium">Home</a>
+                    <a href="dribbling.html" class="text-gray-600 hover:text-accent transition-colors">Dribbling</a>
+                    <a href="shooting.html" class="text-gray-600 hover:text-accent transition-colors">Shooting</a>
+                    <a href="passing.html" class="text-gray-600 hover:text-accent transition-colors">Passing</a>
+                </nav>
+                <button class="md:hidden text-gray-600" id="mobileMenuBtn">
+                    <i class="fa fa-bars text-xl"></i>
+                </button>
+            </div>
+            <!-- Mobile menu -->
+            <div id="mobileMenu" class="md:hidden hidden mt-4 border-t border-gray-100 pt-4">
+                <div class="flex flex-col space-y-3">
+                    <a href="index.html" class="text-accent font-medium py-2">Home</a>
+                    <a href="dribbling.html" class="text-gray-600 hover:text-accent transition-colors py-2">Dribbling</a>
+                    <a href="shooting.html" class="text-gray-600 hover:text-accent transition-colors py-2">Shooting</a>
+                    <a href="passing.html" class="text-gray-600 hover:text-accent transition-colors py-2">Passing</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="container mx-auto px-4 md:px-6 py-16">
+        <section class="max-w-4xl mx-auto text-center mb-16">
+            <!-- 调整后的标题区域，将图片放在Master左侧 -->
+            <div class="flex items-center justify-center flex-wrap gap-4">
+                <div class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-gray-100 p-1 shadow-sm flex-shrink-0">
+                    <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/a529161b7f0541baa88d6afe92d31a02.png~tplv-a9rns2rl98-24:720:720.png?rk3s=1fb89129&x-expires=1758511567&x-signature=eY2Mrr56KNx7sqRTtTyyMvTGf64%3D" 
+                         alt="Basketball" 
+                         class="w-full h-full object-contain rounded-full">
+                </div>
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-light text-gradient">Master Essential Basketball Skills</h2>
+            </div>
+            <p class="text-gray-600 mt-4">Learn fundamental techniques through comprehensive video tutorials designed for all skill levels.</p>
+        </section>
+
+        <!-- Skill buttons with radial gradients -->
+        <section class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Dribbling button -->
+            <a href="dribbling.html" class="group relative overflow-hidden rounded-lg shadow-md transition-all duration-300 hover:shadow-lg">
+                <div class="aspect-[3/4] flex flex-col items-center justify-center p-8 btn-gradient-1 text-white">
+                    <div class="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa fa-hand-paper-o"></i>
+                    </div>
+                    <h3 class="text-xl font-medium mb-2">Dribbling</h3>
+                    <p class="text-sm text-blue-50 text-center">Master ball control and movement</p>
+                </div>
+            </a>
+
+            <!-- Shooting button -->
+            <a href="shooting.html" class="group relative overflow-hidden rounded-lg shadow-md transition-all duration-300 hover:shadow-lg">
+                <div class="aspect-[3/4] flex flex-col items-center justify-center p-8 btn-gradient-2 text-white">
+                    <div class="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa fa-bullseye"></i>
+                    </div>
+                    <h3 class="text-xl font-medium mb-2">Shooting</h3>
+                    <p class="text-sm text-blue-50 text-center">Perfect your form and accuracy</p>
+                </div>
+            </a>
+
+            <!-- Passing button -->
+            <a href="passing.html" class="group relative overflow-hidden rounded-lg shadow-md transition-all duration-300 hover:shadow-lg">
+                <div class="aspect-[3/4] flex flex-col items-center justify-center p-8 btn-gradient-3 text-white">
+                    <div class="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa fa-exchange"></i>
+                    </div>
+                    <h3 class="text-xl font-medium mb-2">Passing</h3>
+                    <p class="text-sm text-blue-50 text-center">Learn precision passing techniques</p>
+                </div>
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white py-6 border-t border-gray-100 mt-20">
+        <div class="container mx-auto px-4 md:px-6 text-center">
+            <p class="text-gray-500 text-sm">&copy; 2025 Basketball Teaching Platform</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
